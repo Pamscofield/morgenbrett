@@ -1,38 +1,38 @@
 [
   {
-    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
     "desc": "",
     "source": "TechCrunch AI"
   },
   {
-    "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-    "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
+    "title": "Here’s what you need to know about AI’s potential threat to encryption",
+    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
     "desc": "",
     "source": "MIT Tech Review"
   },
   {
-    "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-    "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-    "desc": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
+    "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+    "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+    "desc": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tool",
     "source": "Wired AI"
   },
   {
-    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "title": "Google backtracks on controversial AI training policy",
+    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
     "desc": "",
     "source": "TechCrunch AI"
   },
   {
-    "title": "Our 2027 Innovators Under 35 competition is now open",
-    "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
+    "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+    "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
     "desc": "",
     "source": "MIT Tech Review"
   },
   {
-    "title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-    "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-    "desc": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.",
+    "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
+    "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+    "desc": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
     "source": "Wired AI"
   }
 ]
