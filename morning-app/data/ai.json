@@ -1,38 +1,38 @@
 [
   {
-    "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-    "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+    "title": "The unfolding Jensen Huang scandal: a timeline",
+    "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
     "desc": "",
     "source": "TechCrunch AI"
   },
   {
-    "title": "Here’s what you need to know about AI’s potential threat to encryption",
-    "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+    "title": "Building the next cognitive network",
+    "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
     "desc": "",
     "source": "MIT Tech Review"
   },
   {
-    "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-    "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-    "desc": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tool",
+    "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
+    "url": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
+    "desc": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization.",
     "source": "Wired AI"
   },
   {
-    "title": "Google backtracks on controversial AI training policy",
-    "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+    "title": "You can now use Claude by talking to your Apple Watch",
+    "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
     "desc": "",
     "source": "TechCrunch AI"
   },
   {
-    "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
-    "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
+    "title": "The Download: AI’s impacts on cryptography and medicine",
+    "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
     "desc": "",
     "source": "MIT Tech Review"
   },
   {
-    "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
-    "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-    "desc": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+    "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+    "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+    "desc": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
     "source": "Wired AI"
   }
 ]
