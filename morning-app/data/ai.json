@@ -1,13 +1,31 @@
 [
   {
-    "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+    "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
     "desc": "",
     "source": "TechCrunch AI"
   },
   {
-    "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-    "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+    "title": "Energy Systems for the Future",
+    "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/",
+    "desc": "",
+    "source": "MIT Tech Review"
+  },
+  {
+    "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+    "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+    "desc": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+    "source": "Wired AI"
+  },
+  {
+    "title": "Nori launches an AI agent to help families manage their everyday lives",
+    "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+    "desc": "",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "The Download: The retro tech revival and AI’s communication problem",
+    "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
     "desc": "",
     "source": "MIT Tech Review"
   },
@@ -15,24 +33,6 @@
     "title": "Tidal Is Building a Safe Haven From AI Music Slop",
     "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
     "desc": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-    "source": "Wired AI"
-  },
-  {
-    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-    "desc": "",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-    "desc": "",
-    "source": "MIT Tech Review"
-  },
-  {
-    "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-    "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-    "desc": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
     "source": "Wired AI"
   }
 ]
