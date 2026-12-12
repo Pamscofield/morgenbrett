@@ -1,7 +1,7 @@
 [
   {
-    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "title": "Google may have paused its work with data labeling startup Mercor",
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
     "desc": "",
     "source": "TechCrunch AI"
   },
@@ -12,14 +12,14 @@
     "source": "MIT Tech Review"
   },
   {
-    "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-    "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-    "desc": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
+    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+    "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+    "desc": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
     "source": "Wired AI"
   },
   {
-    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
     "desc": "",
     "source": "TechCrunch AI"
   },
@@ -30,9 +30,9 @@
     "source": "MIT Tech Review"
   },
   {
-    "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
-    "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-    "desc": "“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.",
+    "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+    "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+    "desc": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
     "source": "Wired AI"
   }
 ]
