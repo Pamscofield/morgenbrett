@@ -1,7 +1,7 @@
 [
   {
-    "title": "Google may have paused its work with data labeling startup Mercor",
-    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "title": "Claude users’ biggest request is AI safety",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
     "desc": "",
     "source": "TechCrunch AI"
   },
@@ -12,14 +12,14 @@
     "source": "MIT Tech Review"
   },
   {
-    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-    "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-    "desc": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+    "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+    "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+    "desc": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
     "source": "Wired AI"
   },
   {
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "title": "There’s more to the AI viking slop that’s circulating the internet",
+    "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
     "desc": "",
     "source": "TechCrunch AI"
   },
@@ -30,9 +30,9 @@
     "source": "MIT Tech Review"
   },
   {
-    "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-    "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-    "desc": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+    "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+    "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+    "desc": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
     "source": "Wired AI"
   }
 ]
