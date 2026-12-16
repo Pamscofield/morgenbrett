@@ -1,13 +1,31 @@
 [
   {
-    "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
-    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
     "desc": "",
     "source": "TechCrunch AI"
   },
   {
-    "title": "The AI clone economy",
-    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+    "title": "The Download: Teaching robots to move and the AI clone economy",
+    "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+    "desc": "",
+    "source": "MIT Tech Review"
+  },
+  {
+    "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+    "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+    "desc": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
+    "source": "Wired AI"
+  },
+  {
+    "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "desc": "",
+    "source": "TechCrunch AI"
+  },
+  {
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
     "desc": "",
     "source": "MIT Tech Review"
   },
@@ -15,24 +33,6 @@
     "title": "Google Takes on Meta’s Muse With Gemini Agent",
     "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
     "desc": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
-    "source": "Wired AI"
-  },
-  {
-    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-    "desc": "",
-    "source": "TechCrunch AI"
-  },
-  {
-    "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-    "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-    "desc": "",
-    "source": "MIT Tech Review"
-  },
-  {
-    "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-    "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-    "desc": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
     "source": "Wired AI"
   }
 ]
